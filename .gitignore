@@ -1,0 +1,26 @@
+# Python / virtual env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+dist-release-windows-no-console/
+shareable-release/
+.pyinstaller-src/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Local binaries and archives
+stockfish.exe
+stockfish-windows-*.zip
+stockfish/
+*.zip
+
+# Optional local logs
+*.log
